@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#203630">
+  <title>Главная | Тихий свет</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="icon" href="assets/img/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/mobilekit.css">
+  <link rel="stylesheet" href="assets/css/quiet.css">
+  <script src="assets/js/bootstrap.min.js" defer></script>
+  <script src="assets/js/splide.min.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#appCapsule">К содержанию</a>
+  <header class="appHeader quiet-header">
+    <div class="shell header-layout">
+      <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="38" height="38" alt=""> <span>Тихий свет</span></a>
+      <nav class="head-links" aria-label="О сервисе"><a href="team.html">Наша команда</a><a href="soon.html">Скоро будет</a></nav>
+    </div>
+  </header>
+  <main id="appCapsule" class="shell">
+
+    <aside id="install-offer" class="install-offer" aria-label="Установка приложения" hidden>
+      <img src="assets/img/icon-192.png" width="42" height="42" alt="">
+      <div><strong>Установить «Тихий свет»</strong><p>Каталог и корзина будут доступны без интернета.</p><p id="install-help" hidden></p></div>
+      <button id="install-action" class="btn quiet-primary" type="button">Установить</button>
+      <button id="install-close" type="button" class="icon-button" aria-label="Закрыть предложение">×</button>
+    </aside>
+    <section class="hero-panel" aria-labelledby="home-title">
+      <div class="hero-copy"><p class="eyebrow">Похоронный сервис</p><h1 id="home-title">Тихий свет</h1><p>Помогаем выбрать принадлежности для церемонии прощания и памятные изделия. В каталоге можно сравнить позиции и подготовить заявку.</p><a class="btn quiet-primary" href="catalog.html">Смотреть каталог <span aria-hidden="true">→</span></a></div>
+      <div class="hero-image crop photo-flowers" role="img" aria-label="Белые лилии и эвкалипт"></div>
+    </section>
+    <section class="section-block" aria-labelledby="categories-title">
+      <div class="section-head"><h2 id="categories-title">Категории</h2><a href="catalog.html">Весь каталог</a></div>
+      <div id="category-slider" class="splide quiet-slider" aria-labelledby="categories-title">
+        <div class="splide__track"><ul class="splide__list">
+          <li class="splide__slide"><a class="category-card" href="catalog.html?group=wreaths"><span class="crop photo-wreath" aria-hidden="true"></span><span class="category-copy"><strong>Венки</strong><small>Траурные композиции</small></span></a></li>
+          <li class="splide__slide"><a class="category-card" href="catalog.html?group=coffins"><span class="crop photo-coffin" aria-hidden="true"></span><span class="category-copy"><strong>Гробы</strong><small>Деревянные модели</small></span></a></li>
+          <li class="splide__slide"><a class="category-card" href="catalog.html?group=memorials"><span class="crop photo-stone" aria-hidden="true"></span><span class="category-copy"><strong>Памятники</strong><small>Модели из гранита</small></span></a></li>
+          <li class="splide__slide"><a class="category-card" href="catalog.html?group=flowers"><span class="crop photo-flowers" aria-hidden="true"></span><span class="category-copy"><strong>Цветы</strong><small>Белые цветочные композиции</small></span></a></li>
+        </ul></div>
+      </div>
+    </section>
+    <section class="section-block" aria-labelledby="stories-title">
+      <div class="section-head"><h2 id="stories-title">Отзывы в сторис</h2><small>Учебные примеры</small></div>
+      <ul class="story-list story-block">
+        <li><button type="button" class="story-button" data-story="0"><span>А</span> Анна</button></li>
+        <li><button type="button" class="story-button" data-story="1"><span>М</span> Михаил</button></li>
+        <li><button type="button" class="story-button" data-story="2"><span>Е</span> Елена</button></li>
+      </ul>
+      <div class="modal fade stories quiet-story" id="story-modal" tabindex="-1" role="dialog" aria-labelledby="story-person">
+        <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+          <div class="modal-body"><progress id="story-progress" max="1" value="0" aria-label="Ход показа сторис"></progress>
+            <div class="story-heading"><h3 id="story-person">Отзыв</h3><button type="button" data-bs-dismiss="modal" class="icon-button" aria-label="Закрыть сторис">×</button></div>
+            <blockquote id="story-text"></blockquote>
+            <div class="story-actions"><button type="button" class="btn quiet-secondary" id="story-prev">Назад</button><button type="button" class="btn quiet-secondary" id="story-next">Дальше</button></div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+    <section class="section-block" aria-labelledby="featured-title">
+      <div class="section-head"><h2 id="featured-title">Из каталога</h2><a href="catalog.html">Все позиции</a></div>
+      <div class="product-grid" id="featured"></div>
+    </section>
+    <section class="section-block deadline-panel" aria-labelledby="deadline-title">
+      <div><h2 id="deadline-title">Скоро в каталоге</h2><p>До запланированного обновления раздела памятных изделий.</p><a href="soon.html">Подробнее</a></div>
+      <div class="timer" data-countdown role="group" aria-label="Время до обновления"></div>
+    </section>
+    <section class="section-block quiet-card" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Обратная связь</h2>
+      <form class="feedback" data-feedback aria-describedby="home-feedback-note">
+        <p id="home-feedback-note" class="muted">Учебная форма сохраняет обращение в этом браузере.</p>
+        <div class="form-pair">
+          <div><label for="home-feedback-name">Имя</label><input class="form-control" id="home-feedback-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="80" required></div>
+          <div><label for="home-feedback-email">Электронная почта</label><input class="form-control" id="home-feedback-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+        </div>
+        <label for="home-feedback-message">Сообщение</label><textarea class="form-control" id="home-feedback-message" name="message" rows="3" minlength="5" maxlength="1200" required></textarea>
+        <button type="submit" class="btn quiet-primary">Сохранить обращение</button>
+        <output class="form-status" aria-live="polite"></output>
+      </form>
+    </section>
+  </main>
+  <footer class="shell quiet-footer"><small>Учебный проект · Усов Алексей, ИВТ-2</small><a href="team.html">Команда</a><a href="soon.html">Скоро будет</a></footer>
+  <nav class="appBottomMenu quiet-nav" aria-label="Основное меню">
+    <a href="index.html" class="item active" aria-current="page"><span class="icon"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8v9h-6v-6H9v6H3z"></path></svg></span><strong>Главная</strong></a>
+    <a href="catalog.html" class="item"><span class="icon"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z"></path></svg></span><strong>Каталог</strong></a>
+    <a href="cart.html" class="item"><span class="icon"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.5 11h10l3-7H6 M9 20h.01 M17 20h.01"></path></svg><span class="cart-number" data-cart-count>0</span></span><strong>Корзина</strong></a>
+    <a href="contacts.html" class="item"><span class="icon"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h4l2 5-2 2c1 2 2 3 4 4l2-2 5 2v3c0 2-2 3-4 3C10 20 4 14 3 8c0-2 1-4 3-4z"></path></svg></span><strong>Контакты</strong></a>
+  </nav>
+</body>
+</html>
